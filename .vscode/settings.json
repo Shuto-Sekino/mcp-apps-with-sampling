@@ -1,6 +1,6 @@
 {
     "chat.mcp.serverSampling": {
-        "mcp-sampling-tools/.vscode/mcp.json: mcp-sampling": {
+        "mcp-sampling-tools/.vscode/mcp.json: mcp-sampling-tools": {
             "allowedModels": [
                 "copilot/claude-haiku-4.5"
             ]
