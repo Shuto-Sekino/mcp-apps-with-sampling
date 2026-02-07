@@ -8,7 +8,7 @@ export default defineConfig({
     outDir: 'build',
     emptyOutDir: false, // Don't empty the build dir (to preserve tsc output)
     rollupOptions: {
-      input: 'mcp-app.html',
+      input: 'dynamic-ui.html',
     },
   },
 });

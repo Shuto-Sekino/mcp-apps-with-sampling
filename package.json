@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "start": "node build/index.js",
-    "build": "tsc && vite build && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "inspector": "npx @modelcontextprotocol/inspector build/index.js"
   },
   "dependencies": {
